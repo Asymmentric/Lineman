@@ -1,0 +1,55 @@
+{
+    "info":{
+        "name": "Lineman Sample Collection",
+        "description": "This is a sample Lineman collection.",
+        "schema": "LinemanCollectionSchema v1.0"
+    },
+    "item":[
+        {
+            "name":"Test Request",
+            "event":[],
+            "request":{
+                "url":{
+                    "raw":"wss://ws.postman-echo.com/raw",
+                    "protocol":"wss",
+                    "host":[
+                        "ws",
+                        "postman-echo",
+                        "com"
+                    ],
+                    "path":[
+                        "raw"
+                    ]
+
+                },
+                "headers":[],
+                "steps":[
+                    {
+                        "send":{
+                            "mode":"text",
+                            "data":"Hello, WebSocket!"
+                        }
+                    },
+                    {
+                        "receive":{
+                            "mode":"text",
+                            "timeout":5000,
+                            "data":"Hello, WebSocket!",
+                            "assertions":[
+                                {
+                                    "type":"equals",
+                                    "target":"data",
+                                    "value":"Hello, WebSocket!"
+                                }
+                            ]   
+                    
+                        }
+                    }
+                ]
+
+            }
+        }
+    ]
+    
+
+}
