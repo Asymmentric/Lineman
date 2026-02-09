@@ -1,5 +1,6 @@
 ## Folder Structure
-ws-runner/
+```text
+Lineman/
 ├─ src/
 │  ├─ cli/
 │  │  ├─ index.ts
@@ -21,6 +22,7 @@ ws-runner/
 ├─ collections/
 │  └─ sample.json
 └─ package.json
+```
 
 ## CLI
 Build and link locally:
