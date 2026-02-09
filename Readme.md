@@ -1,3 +1,9 @@
+# Lineman
+
+Lineman is a CLI collection runner for **WebSocket** requests.
+
+It’s inspired by **Postman Newman**—Postman’s CLI runner for Postman collections—which primarily targets **REST / request-response** workflows. Lineman takes the same “run a collection from the terminal” approach, but is designed specifically for **WebSocket** interactions (connect, send, receive, and assert on messages).
+
 ## Folder Structure
 ```text
 Lineman/
