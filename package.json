@@ -3,8 +3,14 @@
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
+  "bin": {
+    "lineman": "dist/cli/index.js"
+  },
   "scripts": {
     "dev": "NODE_ENV=dev env-cmd -f .env.dev ts-node-dev ./src/index.ts",
+    "build": "tsc",
+    "start": "node dist/cli/index.js",
+    "cli:dev": "ts-node ./src/cli/index.ts",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],
@@ -14,10 +20,12 @@
     "dotenv": "^17.2.3",
     "express": "^5.2.1",
     "pg": "^8.17.2",
+    "ws": "^8.18.3",
     "winston": "^3.19.0"
   },
   "devDependencies": {
     "@types/express": "^5.0.6",
-    "@types/pg": "^8.16.0"
+    "@types/pg": "^8.16.0",
+    "@types/ws": "^8.18.1"
   }
 }
